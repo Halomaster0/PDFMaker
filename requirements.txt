@@ -1,0 +1,4 @@
+pyautogui
+Pillow
+pynput
+img2pdf
